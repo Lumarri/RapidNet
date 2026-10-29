@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>RapidNet · Tu pantalla conectada</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/tv.js" defer></script>
+  <script src="/playback.js" defer></script>
+  <script src="/receiver.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="RapidNet inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V4h18v14h-7M3 12a9 9 0 0 1 9 9M3 17a4 4 0 0 1 4 4M3 21h.01"/></svg>RapidNet<span>RECEPTOR</span></a>
+    <div class="network"><span class="dot"></span>Conexión local <a id="mode-switch" class="secondary" href="/tv">Modo TV</a></div>
+  </header>
+  <main>
+    <section id="pairing" class="pairing">
+      <div class="pair-copy">
+        <div class="eyebrow">DEL CELULAR A TU PC O TELEVISOR</div>
+        <h1>Una conexión.<br><span>Una pantalla más grande.</span></h1>
+        <p class="intro">Conecta esta pantalla al Wi-Fi que comparte tu celular.</p>
+        <p class="tv-only remote-help">Usa las flechas y OK del control para escribir el código.</p>
+      </div>
+      <div class="pair-card">
+        <div class="card-icon" aria-hidden="true">↗</div>
+        <h2>Conecta con tu celular</h2>
+        <p>Escribe los 8 dígitos que aparecen en la app RapidNet.</p>
+        <form id="pair-form">
+          <label for="pin">Código de conexión</label>
+          <input id="pin" name="pin" inputmode="numeric" autocomplete="off" spellcheck="false" pattern="[0-9 ]{8,9}" maxlength="9" placeholder="0000 0000" required aria-describedby="error">
+          <div id="tv-keypad" class="tv-only keypad" role="group" aria-label="Teclado del código"></div>
+          <button id="connect" type="submit">Conectar pantalla <span aria-hidden="true">→</span></button>
+        </form>
+        <p id="error" class="error" role="alert"></p>
+        <div class="local-note"><span class="dot"></span>La imagen viaja por la red de tu celular.</div>
+      </div>
+      <div class="features"><span>Audio interno</span><span>Hasta 30 fps</span><span>Sin un tercer Wi-Fi</span></div>
+      <noscript>Este receptor necesita JavaScript. Actívalo en el navegador del televisor.</noscript>
+    </section>
+    <section id="viewer" class="viewer" hidden>
+      <div class="viewer-toolbar">
+        <div><span class="live-dot"></span><strong id="status" role="status">Conectado · Esperando imagen</strong><span id="receiver-name" class="stats"></span><span id="stats" class="stats"></span></div>
+        <div class="actions"><button id="audio" class="secondary" type="button" title="Audio interno del celular">Activar audio</button><button id="rotate" class="secondary" type="button" title="Girar imagen 90 grados">Girar 90° ↻</button><button id="fullscreen" class="secondary" type="button">Pantalla completa ⛶</button><button id="hide-controls" class="secondary tv-only" type="button">Ocultar controles</button><button id="disconnect" class="secondary" type="button">Desconectar</button></div>
+      </div>
+      <div id="stage" class="stage" tabindex="-1" aria-label="Transmisión en directo. Pulsa OK para mostrar controles en modo TV.">
+        <div id="waiting" class="waiting"><div class="loader"></div><h2>Tu pantalla está en camino</h2><p>Mantén el celular desbloqueado y abre lo que quieras compartir.</p></div>
+        <canvas id="screen" hidden aria-label="Pantalla del celular en directo"></canvas>
+        <div id="stage-message" class="stage-message" hidden role="status"></div>
+      </div>
+      <p class="viewer-note">Hasta 30 fps · Audio interno · Gira el celular para transmitir en horizontal o usa Girar 90°.</p>
+      <p class="tv-only remote-hint">OK: controles · Atrás: mostrar u ocultar controles</p>
+    </section>
+  </main>
+  <footer><span>RapidNet <b>·</b> De cerca se conecta mejor.</span><span>Red local HTTP · Usa una conexión de confianza</span></footer>
+</body>
+</html>

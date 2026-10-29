@@ -1,0 +1,68 @@
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#e5f0f4;background:#0c1822;font-synthesis:none;--accent:#61e3d5;--muted:#9aaebb;--line:#253742}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column}button,input,a{-webkit-tap-highlight-color:transparent}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.6}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}[hidden]{display:none!important}header{height:94px;margin:0 6%;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:#ecf5f6;font-size:25px;font-weight:800;letter-spacing:-1px}.brand svg{width:28px;height:28px;stroke:var(--accent);stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}.brand span{font-size:9px;letter-spacing:2px;font-weight:500;color:var(--muted);padding:7px 10px;border:1px solid var(--line);border-radius:5px;margin-left:7px}.network{font-size:12px;display:flex;gap:9px;align-items:center;color:#b1cbc9}.dot,.live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}.live-dot{margin-right:9px;box-shadow:0 0 10px #61e3d544}main{flex:1;width:100%}.pairing{text-align:center;padding:62px 20px 40px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:2.2px;color:var(--accent)}h1{font-size:clamp(32px,4.4vw,54px);letter-spacing:-2px;line-height:1.14;margin:20px 0 16px;font-weight:750}h1 span{color:var(--accent)}.intro{color:var(--muted);font-size:14px;margin:0 0 34px}.pair-card{padding:28px 32px 22px;width:100%;max-width:420px;background:linear-gradient(140deg,#172d36,#13232f 65%);border:1px solid #2e484e;border-radius:22px;margin:0 auto;text-align:left;box-shadow:0 16px 80px #0002}.card-icon{background:#234740;color:var(--accent);font-size:24px;border:1px solid #38665e;border-radius:12px;width:44px;height:44px;display:grid;place-items:center;margin-bottom:18px}h2{font-size:20px;letter-spacing:-.5px;margin:0 0 8px}.pair-card>p{font-size:13px;line-height:1.6;color:var(--muted);margin:0 0 23px}label{display:block;font-size:11px;font-weight:600;color:#c3d3dc;margin-bottom:9px}input{display:block;width:100%;border:1px solid #38505a;border-radius:11px;background:#0b1a24;color:#e4f5f2;height:61px;text-align:center;font-size:27px;font-weight:600;letter-spacing:8px;padding-left:15px;outline:none}input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #61e3d511}input::placeholder{color:#536a77}form button{display:flex;align-items:center;justify-content:space-between;width:100%;background:var(--accent);color:#0b292c;border:0;border-radius:10px;padding:15px 18px;font-size:13px;font-weight:750;margin-top:14px}form button:hover{background:#8bece0}form button span{font-size:20px;line-height:16px}.pair-card .error{color:#ffb4ab;font-size:12px;margin:12px 0 0}.error:empty{display:none}.local-note{padding-top:18px;margin-top:22px;border-top:1px solid #2c424b;color:var(--muted);font-size:11px;display:flex;gap:8px;align-items:center}.features{display:flex;gap:24px;justify-content:center;margin-top:25px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.features span:before{content:'✓';color:var(--accent);margin-right:6px}footer{margin:0 6%;border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:15px;font-size:10px;color:#8297a4}footer b{color:var(--accent);margin:0 7px}.viewer{padding:26px 4% 10px}.viewer-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:16px}.viewer-toolbar strong{font-size:12px;font-weight:500}.actions{display:flex;gap:8px}.secondary{font-size:11px;padding:10px 13px;border:1px solid #344854;border-radius:8px;background:#14232f;color:#cbdbe2}.secondary:hover{border-color:var(--accent);color:var(--accent)}.stats{font-size:10px;color:var(--muted);margin-left:14px}.stage{position:relative;background:#050a0f;border:1px solid var(--line);border-radius:16px;width:100%;height:calc(100vh - 245px);min-height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden}.stage:fullscreen{height:100vh;border:0;border-radius:0}canvas{max-width:100%;max-height:100%;object-fit:contain}.waiting{text-align:center;padding:30px;color:#c7d9e3}.waiting p{font-size:12px;color:var(--muted);max-width:360px;line-height:1.7}.loader{width:30px;height:30px;border:2px solid #28434b;border-top-color:var(--accent);border-radius:50%;margin:0 auto 22px;animation:spin 1s linear infinite}.viewer-note{text-align:center;font-size:10px;color:var(--muted);padding:10px}.stage-message{position:absolute;inset:0;background:#0c1822ec;display:grid;place-items:center;text-align:center;padding:30px;font-size:16px;color:#b4d9d5;white-space:pre-line}@keyframes spin{to{transform:rotate(360deg)}}@media(max-width:600px){header{height:76px;margin:0 5%}.brand{font-size:22px}.brand span{display:none}.network{font-size:10px}.pairing{padding-top:40px}h1{letter-spacing:-1px}.pair-card{padding:24px}.features{gap:13px}footer{flex-direction:column;text-align:center}.viewer-toolbar{align-items:flex-start;flex-direction:column}.stage{height:65vh}.stats{display:block;margin:8px 0 0}.secondary{padding:10px}.viewer-note{line-height:1.6}}@media(prefers-reduced-motion:reduce){.loader{animation:none}}
+:root{--playback-version:2}.actions{flex-wrap:wrap;justify-content:flex-end}#audio{max-width:260px;white-space:normal;text-align:left}.viewer-toolbar>div:first-child{min-width:180px}@media(max-width:850px){.viewer-toolbar{align-items:flex-start;flex-direction:column}.actions{justify-content:flex-start}.stage{height:calc(100vh - 290px)}}
+
+/* TV layout works without the browser Fullscreen API. The image keeps its
+   original proportions and the remote can always bring the controls back. */
+.tv-only{display:none}
+.network a{text-decoration:none;margin-left:10px}
+.tv-mode .tv-only{display:block}
+.tv-mode header{height:72px;flex-shrink:0}
+.tv-mode footer{display:none}
+.tv-mode .pairing{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:20px 48px;max-width:1240px;margin:auto;padding:28px 5%;text-align:left;align-items:center}
+.tv-mode .pair-copy{grid-column:1;grid-row:1}
+.tv-mode .eyebrow{font-size:14px;letter-spacing:1.5px}
+.tv-mode h1{font-size:42px;letter-spacing:-1.5px}
+.tv-mode .intro{font-size:20px;line-height:1.5;margin-bottom:24px}
+.tv-mode .remote-help{font-size:18px;line-height:1.6;color:var(--muted);max-width:390px}
+.tv-mode .pair-card{grid-column:2;grid-row:1 / span 2;padding:22px;max-width:400px}
+.tv-mode .card-icon,.tv-mode .local-note{display:none}
+.tv-mode h2{font-size:22px}
+.tv-mode .pair-card>p{font-size:16px;line-height:1.5;margin-bottom:14px}
+.tv-mode label{font-size:15px}
+.tv-mode input{height:52px;font-size:28px;letter-spacing:7px}
+.tv-mode .keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.tv-mode .keypad button{height:40px;display:block;margin:0;padding:4px;border:1px solid #38505a;border-radius:8px;background:#1c333e;color:#e5f0f4;font-size:21px;font-weight:600;text-align:center}
+.tv-mode .keypad button[data-key="delete"],.tv-mode .keypad button[data-key="clear"]{font-size:15px}
+.tv-mode #connect{min-height:48px;font-size:17px;padding:12px 16px;margin-top:12px}
+.tv-mode .pair-card .error{font-size:15px}
+.tv-mode .features{grid-column:1;grid-row:2;justify-content:flex-start;font-size:15px;gap:14px;margin:0;align-self:start}
+.tv-mode button:focus,.tv-mode a:focus,.tv-mode input:focus{outline:3px solid var(--accent);outline-offset:4px;box-shadow:0 0 0 6px #0c1822}
+.tv-mode .secondary{font-size:16px;padding:12px 16px;min-height:48px}
+.tv-mode.is-viewing{height:100vh;overflow:hidden}
+.tv-mode.is-viewing header{display:none}
+.tv-mode.is-viewing .viewer{padding:0}
+.tv-mode.is-viewing .stage{height:100vh;min-height:0;border:0;border-radius:0}
+.tv-mode .stage canvas{width:100%;height:100%;object-fit:contain}
+.tv-mode .stage canvas.fill-screen{object-fit:cover}
+.tv-mode.is-viewing .viewer-toolbar{position:fixed;top:0;left:0;right:0;z-index:5;padding:22px 4% 24px;background:linear-gradient(#0c1822fa,#0c1822e8 80%,transparent);margin:0;flex-direction:column;align-items:stretch;gap:16px}
+.tv-mode .viewer-toolbar strong{font-size:18px}
+.tv-mode .stats{font-size:16px}
+.tv-mode .actions{justify-content:center}
+.tv-mode .viewer-note{display:none}
+.tv-mode .remote-hint{position:fixed;bottom:10px;left:0;right:0;margin:0;text-align:center;color:#cbdbe2;text-shadow:0 1px 4px #000;font-size:14px;pointer-events:none}
+.tv-mode.controls-hidden .viewer-toolbar{visibility:hidden;pointer-events:none}
+.tv-mode.hint-hidden .remote-hint{display:none}
+.tv-mode .viewer:fullscreen{width:100%;height:100%;background:#050a0f}
+.tv-mode .viewer:-webkit-full-screen{width:100%;height:100%;background:#050a0f}
+@media(max-width:900px){
+  .tv-mode .pairing{grid-template-columns:1fr;gap:22px;max-width:540px}
+  .tv-mode .pair-copy,.tv-mode .pair-card,.tv-mode .features{grid-column:1;grid-row:auto}
+  .tv-mode .pair-card{max-width:none}
+  .tv-mode h1{font-size:30px}
+  .tv-mode .intro{font-size:17px;margin-bottom:12px}
+  .tv-mode .remote-help{font-size:15px}
+  .tv-mode .network{font-size:0}
+  .tv-mode .network a{font-size:15px}
+  .tv-mode .stats{display:block;margin:8px 0 0}
+}
+@media(min-width:901px) and (max-height:600px){
+  .tv-mode header{height:58px}
+  .tv-mode .pairing{padding-top:16px;padding-bottom:16px}
+  .tv-mode .pair-card{padding:16px}
+  .tv-mode .pair-card>p{font-size:14px;margin-bottom:8px}
+  .tv-mode h2{font-size:19px}
+  .tv-mode input{height:44px}
+  .tv-mode .keypad{gap:4px;margin-top:8px}
+  .tv-mode .keypad button{height:32px;font-size:18px}
+  .tv-mode #connect{min-height:40px;padding:8px 12px;margin-top:8px}
+}
